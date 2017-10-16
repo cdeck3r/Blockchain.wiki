@@ -17,8 +17,8 @@ Studentisches Projekt für die Untersuchung von Blockchain Technologien, die Erf
 Das Projekt wird in einer kollaborativen Zusammenarbeit eines verteilten Teams von Experten durchgeführt. Dafür ist ein umfassender und durchgängiger Einsatz entsprechender Online-Werkzeuge erforderlich. Dies bezeichnen wir als _digitales Projekt_. Tools für die gemeinsame Projektdurchführung sind:
 
 * [github](https://github.com/cdeck3r/Blockchain): Development repo, Wiki für Informationssammlung
-* Trello: Arbeitsorganisation
-* Slack: Online Kollaboration
+* [Trello](https://trello.com/b/J2ONmi0y): Arbeitsorganisation
+* [Slack](https://scm-blockchain.slack.com): Online Kollaboration
 * [Appear.in](http://appear.in/): Online Meetings mit Audio, Video und Screensharing
 
 Teilnehmer
