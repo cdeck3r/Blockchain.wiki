@@ -10,7 +10,7 @@ Studentisches Projekt für die Untersuchung von Blockchain Technologien, die Erf
 * Studierende sollen die differenzierenden Merkmale von Blockchain-Technologien auf Use Cases in Unternehmen beziehen
 * Studierende sollen in ihrem Alltag eine HHZ spezifische Blockchain Anwendung nutzen können
 
-[Initiale Projekt-Slides]()
+[Initiale Projekt-Slides](https://github.com/cdeck3r/Blockchain/raw/master/Projekt_Blockchain_CDAR.pdf)
 
 ## Digitales Projekt
 
