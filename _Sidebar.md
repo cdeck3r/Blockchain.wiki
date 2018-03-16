@@ -14,25 +14,25 @@
    * Vergleich der Plattformen
    
    
-# - Blockchain Technologie
-  ##  * Arten von Blockchains
-   ###      + Öffentliche
-   ###      + Private
-   ###      + Konsortium
-   ###      + Vergleich der Blockchain Technologien
+## - Blockchain Technologie
+  ###  * Arten von Blockchains
+       + Öffentliche
+       + Private
+       + Konsortium
+       + Vergleich der Blockchain Technologien
      
-#  - Potenzielle Einsatz- und Anwendungsbereiche
-  ##     * Smart Contracts
-  ##    * Revolution des Bezahlsystems
-  ##    * Wahlen
+## - Potenzielle Einsatz- und Anwendungsbereiche
+      * Smart Contracts
+      * Revolution des Bezahlsystems
+      * Wahlen
 
        
- # - SWOT Analyse
+## - SWOT Analyse
 
-#  - IOC
- ##   * Grundlagen
- ##    * Funktionsweise
- ##    * Sicherheitsaspekte
- ##    * Marktanalyse
- ##    * BMCs zu ICOs aufstellen
+##  - IOC
+   * Grundlagen
+   * Funktionsweise
+   * Sicherheitsaspekte
+   * Marktanalyse
+   * BMCs zu ICOs aufstellen
  
