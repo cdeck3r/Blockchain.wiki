@@ -2,7 +2,8 @@
 **B_B_B Blockchain**
 
 ## Inhaltsangabe
-### - Grundlagen von Blockchain
+
+### Grundlagen von Blockchain
      * Hype Cycle
      * Begriff Blockchain
      * Hash Funktion
@@ -11,25 +12,25 @@
      * NXT
      * Ethereum
      * IOTA
-   * Vergleich der Plattformen
+     * Vergleich der Plattformen
    
    
-## - Blockchain Technologie
+## Blockchain Technologie
   ###  * Arten von Blockchains
-       + Öffentliche
-       + Private
-       + Konsortium
-       + Vergleich der Blockchain Technologien
+       *  Öffentliche
+       *  Private
+       *  Konsortium
+       *  Vergleich der Blockchain Technologien
      
-## - Potenzielle Einsatz- und Anwendungsbereiche
+## Potenzielle Einsatz- und Anwendungsbereiche
       * Smart Contracts
       * Revolution des Bezahlsystems
       * Wahlen
 
        
-## - SWOT Analyse
+## SWOT Analyse
 
-##  - IOC
+## IOC
    * Grundlagen
    * Funktionsweise
    * Sicherheitsaspekte
