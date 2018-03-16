@@ -1,15 +1,17 @@
 
-# # Inhaltsangabe
-## - Grundlagen von Blockchain
-  ### * Hype Cycle
-  ###   * Begriff Blockchain
-  ###   * Hash Funktion
-  ###   * Transaktionen, Zahlungsverkehr
-  ###   * Hash Funktion
-  ###   * NXT
-  ###   * Ethereum
-  ###   * IOTA
-  ###   * Vergleich der Plattformen
+**B_B_B Blockchain**
+
+## Inhaltsangabe
+### - Grundlagen von Blockchain
+     * Hype Cycle
+     * Begriff Blockchain
+     * Hash Funktion
+     * Transaktionen, Zahlungsverkehr
+     * Hash Funktion
+     * NXT
+     * Ethereum
+     * IOTA
+   * Vergleich der Plattformen
    
    
 # - Blockchain Technologie
