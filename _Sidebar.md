@@ -7,7 +7,8 @@
 *       Hype Cycle
 *       Begriff Blockchain
 *       Hash Funktion
-*       Transaktionen, Zahlungsverkehr
+*       Transaktionen, 
+        Zahlungsverkehr
 *       Hash Funktion
 *       NXT
 *       Ethereum
