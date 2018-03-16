@@ -32,9 +32,9 @@
 4. ## SWOT Analyse
 
 5. ## IOC
- *   * Grundlagen
-*    * Funktionsweise
-*    * Sicherheitsaspekte
-*    * Marktanalyse
-*    * BMCs zu ICOs aufstellen
+*     Grundlagen
+*     Funktionsweise
+*     Sicherheitsaspekte
+*     Marktanalyse
+*     BMCs zu ICOs aufstellen
  
