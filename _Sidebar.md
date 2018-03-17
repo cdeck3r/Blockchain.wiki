@@ -22,11 +22,12 @@
 *          Private
 *          Konsortium
 *          Vergleich der 
-*          Blockchain Technologien
+           Blockchain Technologien
      
 3. ## Potenzielle Einsatz- und Anwendungsbereiche
 *        Smart Contracts
-*        Revolution des Bezahlsystems
+*        Revolution des 
+         Bezahlsystems
 *        Wahlen
 
        
