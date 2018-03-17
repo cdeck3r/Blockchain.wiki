@@ -18,15 +18,16 @@
    
 2. ## Blockchain Technologie
   ###  * Arten von Blockchains
-       *  Öffentliche
-       *  Private
-       *  Konsortium
-       *  Vergleich der Blockchain Technologien
+*          Öffentliche
+*          Private
+*          Konsortium
+*          Vergleich der 
+*          Blockchain Technologien
      
 3. ## Potenzielle Einsatz- und Anwendungsbereiche
-      * Smart Contracts
-      * Revolution des Bezahlsystems
-      * Wahlen
+*        Smart Contracts
+*        Revolution des Bezahlsystems
+*        Wahlen
 
        
 4. ## SWOT Analyse
