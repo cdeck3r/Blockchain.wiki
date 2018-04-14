@@ -3,6 +3,17 @@
 
 # 1 Grundlagen von Blockchain
 
+## Bitcoin
+* https://www.krypto-magazin.de/bitcoin-mining/
+* https://www.krypto-magazin.de/das-maerchen-vom-mining-pool/ 
+* https://www.btc-echo.de/tutorial/wie-kann-ich-bitcoins-minen/ 
+* http://www.focus.de/finanzen/praxistipps/bitcoin-was-ist-das_id_7638864.html
+* http://kryptoinvest.de/bitcoin/   
+* https://blog.hypovereinsbank.de/bitcoin-blockchain-erklaerung/   
+* https://bitcoin.org/de/wie-es-funktioniert 
+* https://www.coindesk.com/information/what-is-bitcoin/
+* https://www.btc-echo.de/tutorial/was-sind-bitcoins/ 
+
 
 
 # 2 Blockchain Technologie
