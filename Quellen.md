@@ -22,17 +22,16 @@
 # 5 SWOT Analyse
 
 
-
 # 6 ICO
 
-[BTC-Echo]: https://www.btc-echo.de/tutorial/was-ist-ein-ico-und-wie-funktionieren-tokensales/ 
+https://www.btc-echo.de/tutorial/was-ist-ein-ico-und-wie-funktionieren-tokensales/ 
 
-[Decentralbox]: https://decentralbox.com/ico-tokensale-unterschied/ 
+https://decentralbox.com/ico-tokensale-unterschied/ 
 
-[Blockchaincenter]: https://www.blockchaincenter.net/wiki/ico/ 
+https://www.blockchaincenter.net/wiki/ico/ 
 
-[gruenderszene]: https://www.gruenderszene.de/lexikon/begriffe/initial-coin-offering-ico 
+https://www.gruenderszene.de/lexikon/begriffe/initial-coin-offering-ico 
 
-[steemit]:https://steemit.com/ico/@uypflo/grundlagen-zu-ico-initial-coin-offering-investieren-ja-oder-nein  
+https://steemit.com/ico/@uypflo/grundlagen-zu-ico-initial-coin-offering-investieren-ja-oder-nein  
 
-[companisto]: https://www.companisto.com/de/glossary/initial-coin-offering-ico 
+https://www.companisto.com/de/glossary/initial-coin-offering-ico 
