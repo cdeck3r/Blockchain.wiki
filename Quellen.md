@@ -86,11 +86,11 @@
 
 * https://www.companisto.com/de/glossary/initial-coin-offering-ico 
 
-5.2 
+## 5.2 Marktanalyse 
 
 https://medium.com/cryptomonday/ico-investments-how-to-analyse-an-ico-20c354d9630d
 
-5.3
+## 5.3 BMCs zu ICOs aufstellen
 
 * http://tokencanvas.it/
 
