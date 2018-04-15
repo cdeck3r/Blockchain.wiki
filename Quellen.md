@@ -50,3 +50,10 @@ https://www.gruenderszene.de/lexikon/begriffe/initial-coin-offering-ico
 https://steemit.com/ico/@uypflo/grundlagen-zu-ico-initial-coin-offering-investieren-ja-oder-nein  
 
 https://www.companisto.com/de/glossary/initial-coin-offering-ico 
+
+5.3
+http://tokencanvas.it/
+
+https://medium.com/@pstehlik/evaluating-blockchain-projects-with-token-economy-canvas-908bc1bab6
+
+https://blockchainhub.net/blog/blog/token-ico-investment-evaluation-canvas/
