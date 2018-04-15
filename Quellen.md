@@ -29,9 +29,9 @@
 
 # 4 Potenzielle Einsatz und Anwendungsbereiche
 
-[Kal16]: Thomas Kaltofen, Weit mehr als smart Contracts. Blockchain im Einsatz. In: Computerwoche (18.10.2016)., https://www.computerwoche.de/a/blockchain-im-einsatz,3316539,2 
+Thomas Kaltofen, Weit mehr als smart Contracts. Blockchain im Einsatz. In: Computerwoche (18.10.2016)., https://www.computerwoche.de/a/blockchain-im-einsatz,3316539,2 
 
-[Kal16]: Thomas Kaltofen, Weit mehr als smart Contracts. Blockchain im Einsatz. In: Computerwoche (18.10.2016)., https://www.computerwoche.de/a/blockchain-im-einsatz,3316539
+Thomas Kaltofen, Weit mehr als smart Contracts. Blockchain im Einsatz. In: Computerwoche (18.10.2016)., https://www.computerwoche.de/a/blockchain-im-einsatz,3316539
 
 
 
