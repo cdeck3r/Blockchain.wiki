@@ -26,6 +26,10 @@
 
 # 3 Sicherheit
 
+https://blockgeeks.com/guides/what-is-hashing/
+https://www.quora.com/How-is-the-Ethereum-blockchain-different-from-the-Bitcoin-blockchain
+http://www.sepaforcorporates.com/thoughts/difference-bitcoin-ethereum-ripple-litecoin/
+https://www.valuewalk.com/2018/01/bitcoin-vs-ethereum-vs-ripple-comparison/
 
 # 4 Potenzielle Einsatz und Anwendungsbereiche
 
