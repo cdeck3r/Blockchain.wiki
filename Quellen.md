@@ -35,10 +35,9 @@ Thomas Kaltofen, Weit mehr als smart Contracts. Blockchain im Einsatz. In: Compu
 
 
 
-# 5 SWOT Analyse
 
 
-# 6 ICO
+# 5 ICO
 
 https://www.btc-echo.de/tutorial/was-ist-ein-ico-und-wie-funktionieren-tokensales/ 
 
