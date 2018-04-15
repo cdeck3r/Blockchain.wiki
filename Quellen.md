@@ -55,6 +55,10 @@ https://steemit.com/ico/@uypflo/grundlagen-zu-ico-initial-coin-offering-investie
 
 https://www.companisto.com/de/glossary/initial-coin-offering-ico 
 
+5.2
+
+https://medium.com/cryptomonday/ico-investments-how-to-analyse-an-ico-20c354d9630d
+
 5.3
 
 http://tokencanvas.it/
